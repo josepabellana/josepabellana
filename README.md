@@ -8,6 +8,6 @@ CTO and software engineer with experience in:
 - Oracle as DB Admin for a PMS platform for Swiss Banking system - 40+ connections
 - Worked +5 years with Hetzner, AWS, Google Cloud and Azure deploying and maintaining infrastructure
 - Odoo, Shopify, Zendesk Administrator
-- 
+  
 
 - Experience with Tableau, Alteryx and PowerBI
